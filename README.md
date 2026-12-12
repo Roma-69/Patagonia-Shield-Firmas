@@ -5,10 +5,10 @@ peligrosas por su huella SHA-256.
 
 | | |
 |---|---|
-| Revisión | 5 |
-| Huellas de APK | 10240 |
-| Certificados de malware | 204 |
-| Generada | 2026-12-11 |
+| Revisión | 6 |
+| Huellas de APK | 10244 |
+| Certificados de malware | 395 |
+| Generada | 2026-12-12 |
 | Fuente | [MalwareBazaar](https://bazaar.abuse.ch/) (abuse.ch) |
 
 ## Cómo se verifica
